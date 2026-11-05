@@ -1,0 +1,9 @@
+#below is a list of requirements for ONLY THE PRE JETSON TESTING
+#Testing on Thu, Nov 5 is to be done on a M5 Mac Pro in the drone lab
+
+numpy==1.26.4
+opencv-python==4.10.0.84
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.40
+lapx==0.5.11
