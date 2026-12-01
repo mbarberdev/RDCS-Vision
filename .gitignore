@@ -3,7 +3,9 @@ __pycache__/
 *.pyc
 .DS_Store
 runs/
-*.pt# Byte-compiled / optimized / DLL files
+*.pt
+
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
